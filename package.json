@@ -62,7 +62,7 @@
     "@angular-devkit/schematics": "22.0.0",
     "@angular/build": "22.0.0",
     "@angular/cdk": "22.0.0",
-    "@angular/cli": "22.0.0",
+    "@angular/cli": "22.3.0",
     "@angular/compiler-cli": "22.0.0",
     "@angular/language-service": "22.0.0",
     "@playwright/test": "^1.56.1",
