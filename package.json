@@ -60,7 +60,7 @@
   "devDependencies": {
     "@angular-devkit/core": "22.0.0",
     "@angular-devkit/schematics": "22.0.0",
-    "@angular/build": "22.0.0",
+    "@angular/build": "22.3.1",
     "@angular/cdk": "22.0.0",
     "@angular/cli": "22.0.0",
     "@angular/compiler-cli": "22.0.0",
